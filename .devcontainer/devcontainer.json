@@ -1,0 +1,7 @@
+{
+  "features": {
+    "ghcr.io/devcontainers-community/features/bazel:1": {
+      "version": "latest"
+    }
+  }
+}
